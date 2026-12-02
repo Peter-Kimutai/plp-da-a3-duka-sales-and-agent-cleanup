@@ -1,0 +1,5 @@
+Pandas
+numpy
+openpyxl
+jupyter
+tabulate
